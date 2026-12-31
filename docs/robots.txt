@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tempestfrogdock.github.io/zAPrET-disCoRD-yOUtuBe-2.0.0/sitemap.xml
